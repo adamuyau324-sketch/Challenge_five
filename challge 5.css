@@ -1,0 +1,37 @@
+button{
+ width: 48%;
+ height: 35px;
+ text-align: left;
+}
+.sec{
+  background-color: rgb(38, 36, 36);
+  color: white;
+  text-align: center;
+  
+}
+.first{
+  font-family: sans-serif;
+  font-size: 12px;
+}
+.pic{
+  margin-left: 55%;
+  margin-top: -70%;
+  height: 370px;
+}
+body{
+  background-color: black;
+}
+.mee{
+ margin-left: 250px;
+ background-color: white;
+ padding: 25px;
+ width: 45%;
+ height: 340px;
+ border-radius: 3%;
+ margin-top: 7%;
+}
+.photo{
+  height: 12px;
+  margin-right: 1%;
+  
+}
